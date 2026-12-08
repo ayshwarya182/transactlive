@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beneficiaries - TransactLive</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f3f6fb;
+        }
+
+        header {
+            background: #102b55;
+            color: white;
+            padding: 18px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .beneficiary-container {
+            max-width: 750px;
+            margin: 40px auto;
+            padding: 25px;
+        }
+
+        .beneficiary-card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+            margin-bottom: 25px;
+        }
+
+        h1, h2, h3 {
+            color: #102b55;
+        }
+
+        .beneficiary-card input {
+            width: 100%;
+            padding: 13px;
+            margin: 10px 0;
+            border: 1px solid #cbd5e1;
+            border-radius: 7px;
+            box-sizing: border-box;
+        }
+
+        button {
+            padding: 12px 20px;
+            background: #1769aa;
+            color: white;
+            border: none;
+            border-radius: 7px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background: #102b55;
+        }
+
+        #beneficiaryResult .dashboard-card {
+            background: white;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+        }
+
+        @media(max-width: 600px) {
+            .beneficiary-container {
+                margin: 20px auto;
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>🏦 TransactLive</h2>
+        <a href="dashboard.html">Back to Dashboard</a>
+    </header>
+
+    <main class="beneficiary-container">
+
+        <div class="beneficiary-card">
+
+            <h1>👥 Manage Beneficiaries</h1>
+            <p>Add and manage your saved bank beneficiaries.</p>
+
+            <h3>Add New Beneficiary</h3>
+
+            <form id="beneficiaryForm">
+
+                <input
+                    type="number"
+                    id="beneficiaryUserId"
+                    placeholder="Enter Your User ID"
+                    required>
+
+                <input
+                    type="text"
+                    id="beneficiaryName"
+                    placeholder="Beneficiary Name"
+                    required>
+
+                <input
+                    type="text"
+                    id="beneficiaryAccount"
+                    placeholder="Beneficiary Account Number"
+                    required>
+
+                <button type="submit">Add Beneficiary</button>
+
+            </form>
+
+        </div>
+
+        <div class="beneficiary-card">
+
+            <h2>My Beneficiaries</h2>
+
+            <p>View your saved beneficiaries below.</p>
+
+            <button onclick="loadBeneficiaries()">
+                View Beneficiaries
+            </button>
+
+            <div id="beneficiaryResult"></div>
+
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

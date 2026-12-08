@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UPI Payment - TransactLive</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f3f6fb;
+        }
+
+        header {
+            background: #102b55;
+            color: white;
+            padding: 18px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .upi-container {
+            max-width: 480px;
+            margin: 55px auto;
+            padding: 35px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .upi-container h1 {
+            text-align: center;
+            color: #102b55;
+        }
+
+        .upi-container p {
+            text-align: center;
+            color: #64748b;
+        }
+
+        .upi-container input {
+            width: 94%;
+            padding: 13px;
+            margin: 12px 0;
+            border: 1px solid #cbd5e1;
+            border-radius: 7px;
+            box-sizing: border-box;
+        }
+
+        .upi-container button {
+            width: 100%;
+            padding: 14px;
+            margin-top: 15px;
+            background: #1769aa;
+            color: white;
+            border: none;
+            border-radius: 7px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .upi-container button:hover {
+            background: #102b55;
+        }
+
+        #upiResult {
+            margin-top: 20px;
+            color: #15803d;
+            overflow-wrap: anywhere;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>🏦 TransactLive</h2>
+        <a href="dashboard.html">Back to Dashboard</a>
+    </header>
+
+    <section class="upi-container">
+
+        <h1>📱 UPI Payment</h1>
+        <p>Send money using a UPI ID.</p>
+
+        <form id="upiForm">
+
+            <input
+                type="text"
+                id="upiSender"
+                placeholder="Your Account Number"
+                required>
+
+            <input
+                type="text"
+                id="receiverUpi"
+                placeholder="Receiver UPI ID"
+                required>
+
+            <input
+                type="number"
+                id="upiAmount"
+                placeholder="Enter Amount (₹)"
+                min="1"
+                step="0.01"
+                required>
+
+            <button type="submit">Pay Now</button>
+
+        </form>
+
+        <p id="upiResult"></p>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

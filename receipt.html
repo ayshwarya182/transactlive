@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Receipt - TransactLive</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f3f6fb;
+        }
+
+        header {
+            background: #102b55;
+            color: white;
+            padding: 18px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .receipt-container {
+            max-width: 650px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .receipt-card {
+            background: white;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+        }
+
+        .receipt-title {
+            text-align: center;
+            color: #102b55;
+            border-bottom: 2px dashed #cbd5e1;
+            padding-bottom: 20px;
+        }
+
+        .receipt-title h1 {
+            margin-bottom: 8px;
+        }
+
+        #receiptDetails {
+            margin-top: 25px;
+            overflow-wrap: anywhere;
+        }
+
+        #receiptDetails p {
+            padding: 12px 0;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .print-button {
+            display: block;
+            width: 100%;
+            padding: 14px;
+            margin-top: 25px;
+            background: #1769aa;
+            color: white;
+            border: none;
+            border-radius: 7px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .print-button:hover {
+            background: #102b55;
+        }
+
+        .receipt-footer {
+            text-align: center;
+            color: #64748b;
+            margin-top: 25px;
+            font-size: 13px;
+        }
+
+        @media print {
+            body {
+                background: white;
+            }
+
+            header, .print-button {
+                display: none;
+            }
+
+            .receipt-container {
+                margin: 0;
+                padding: 0;
+            }
+
+            .receipt-card {
+                box-shadow: none;
+                border: 1px solid #ddd;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>🏦 TransactLive</h2>
+        <a href="dashboard.html">Back to Dashboard</a>
+    </header>
+
+    <main class="receipt-container">
+
+        <div class="receipt-card">
+
+            <div class="receipt-title">
+                <h1>Payment Receipt</h1>
+                <p>TransactLive Digital Banking</p>
+                <p>Transaction Confirmation</p>
+            </div>
+
+            <div id="receiptDetails">
+                Loading receipt...
+            </div>
+
+            <div class="receipt-footer">
+                <p>Thank you for using TransactLive.</p>
+                <p>This is a digitally generated demo receipt.</p>
+            </div>
+
+            <button class="print-button" onclick="window.print()">
+                🖨️ Print Receipt
+            </button>
+
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

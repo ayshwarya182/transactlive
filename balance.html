@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account Balance - TransactLive</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f3f6fb;
+        }
+
+        header {
+            background: #102b55;
+            color: white;
+            padding: 18px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .balance-container {
+            max-width: 480px;
+            margin: 65px auto;
+            padding: 35px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .balance-container h1 {
+            color: #102b55;
+        }
+
+        .balance-container p {
+            color: #64748b;
+        }
+
+        .balance-container input {
+            width: 90%;
+            padding: 13px;
+            margin: 15px 0;
+            border: 1px solid #cbd5e1;
+            border-radius: 7px;
+        }
+
+        .balance-container button {
+            background: #1769aa;
+            color: white;
+            border: none;
+            padding: 13px 25px;
+            border-radius: 7px;
+            cursor: pointer;
+        }
+
+        .balance-container button:hover {
+            background: #102b55;
+        }
+
+        #balanceResult {
+            margin-top: 25px;
+            color: #15803d;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>🏦 TransactLive</h2>
+        <a href="dashboard.html">Back to Dashboard</a>
+    </header>
+
+    <section class="balance-container">
+
+        <h1>💰 Account Balance</h1>
+
+        <p>Check your available bank account balance.</p>
+
+        <input
+            type="text"
+            id="accountNumber"
+            placeholder="Enter Account Number">
+
+        <br>
+
+        <button onclick="checkBalance()">Check Balance</button>
+
+        <h2 id="balanceResult"></h2>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

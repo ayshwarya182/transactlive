@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TransactLive Login</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #102b55, #1769aa);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        .login-container {
+            background: white;
+            width: 100%;
+            max-width: 420px;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+            text-align: center;
+            box-sizing: border-box;
+        }
+
+        .logo {
+            font-size: 34px;
+            margin-bottom: 10px;
+        }
+
+        h1 {
+            color: #102b55;
+            margin-bottom: 25px;
+        }
+
+        h2 {
+            color: #1e293b;
+        }
+
+        .description {
+            color: #64748b;
+            margin-bottom: 25px;
+        }
+
+        input {
+            width: 100%;
+            padding: 14px;
+            margin: 10px 0;
+            border: 1px solid #cbd5e1;
+            border-radius: 7px;
+            box-sizing: border-box;
+            font-size: 15px;
+        }
+
+        input:focus {
+            outline: none;
+            border-color: #1769aa;
+        }
+
+        button {
+            width: 100%;
+            padding: 14px;
+            margin-top: 15px;
+            background: #1769aa;
+            color: white;
+            border: none;
+            border-radius: 7px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #102b55;
+        }
+
+        .register-link {
+            margin-top: 25px;
+            color: #64748b;
+        }
+
+        a {
+            color: #1769aa;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .home-link {
+            display: inline-block;
+            margin-top: 18px;
+        }
+
+        @media(max-width: 480px) {
+            .login-container {
+                padding: 28px 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <section class="login-container">
+
+        <div class="logo">🏦</div>
+
+        <h1>TransactLive</h1>
+
+        <h2>Welcome Back!</h2>
+
+        <p class="description">
+            Login to your digital banking account.
+        </p>
+
+        <form id="loginForm">
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter Email"
+                required>
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Enter Password"
+                required>
+
+            <button type="submit">Login Securely</button>
+
+        </form>
+
+        <p class="register-link">
+            Don't have an account?
+            <a href="register.html">Register here</a>
+        </p>
+
+        <a class="home-link" href="index.html">
+            ← Back to Home
+        </a>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

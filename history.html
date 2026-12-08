@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transaction History - TransactLive</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f3f6fb;
+        }
+
+        header {
+            background: #102b55;
+            color: white;
+            padding: 18px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .history-container {
+            max-width: 950px;
+            margin: 40px auto;
+            padding: 30px;
+        }
+
+        .history-search {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+            margin-bottom: 25px;
+        }
+
+        .history-search h1 {
+            color: #102b55;
+        }
+
+        .history-search input {
+            width: 65%;
+            padding: 13px;
+            border: 1px solid #cbd5e1;
+            border-radius: 7px;
+            box-sizing: border-box;
+        }
+
+        .history-search button {
+            padding: 13px 20px;
+            background: #1769aa;
+            color: white;
+            border: none;
+            border-radius: 7px;
+            cursor: pointer;
+            margin-left: 8px;
+        }
+
+        .history-search button:hover {
+            background: #102b55;
+        }
+
+        #historyResult .dashboard-card {
+            background: white;
+            padding: 22px;
+            margin: 15px 0;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+        }
+
+        #historyResult button {
+            padding: 10px 18px;
+            background: #1769aa;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        @media(max-width: 600px) {
+            .history-search input {
+                width: 100%;
+            }
+
+            .history-search button {
+                margin: 12px 0;
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>🏦 TransactLive</h2>
+        <a href="dashboard.html">Back to Dashboard</a>
+    </header>
+
+    <section class="history-container">
+
+        <div class="history-search">
+
+            <h1>📜 Transaction History</h1>
+
+            <p>View your previous banking transactions.</p>
+
+            <input
+                type="text"
+                id="historyAccount"
+                placeholder="Enter Account Number">
+
+            <button onclick="loadHistory()">View History</button>
+
+        </div>
+
+        <div id="historyResult"></div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

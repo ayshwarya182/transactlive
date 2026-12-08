@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Payment - TransactLive</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f3f6fb;
+        }
+
+        header {
+            background: #102b55;
+            color: white;
+            padding: 18px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .qr-container {
+            max-width: 550px;
+            margin: 45px auto;
+            padding: 20px;
+        }
+
+        .qr-card {
+            background: white;
+            padding: 35px;
+            border-radius: 14px;
+            box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+            text-align: center;
+        }
+
+        h1 {
+            color: #102b55;
+            margin-bottom: 10px;
+        }
+
+        .description {
+            color: #64748b;
+            margin-bottom: 25px;
+        }
+
+        input {
+            width: 100%;
+            padding: 14px;
+            margin: 10px 0;
+            border: 1px solid #cbd5e1;
+            border-radius: 7px;
+            box-sizing: border-box;
+        }
+
+        button {
+            width: 100%;
+            padding: 14px;
+            margin-top: 15px;
+            background: #1769aa;
+            color: white;
+            border: none;
+            border-radius: 7px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #102b55;
+        }
+
+        #qrResult {
+            margin-top: 25px;
+            overflow-wrap: anywhere;
+        }
+
+        #qrResult img {
+            display: block;
+            max-width: 230px;
+            width: 100%;
+            height: auto;
+            margin: 20px auto;
+            padding: 12px;
+            background: white;
+            border: 1px solid #e2e8f0;
+            border-radius: 10px;
+        }
+
+        @media(max-width: 600px) {
+            .qr-container {
+                margin: 20px auto;
+            }
+
+            .qr-card {
+                padding: 25px 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>🏦 TransactLive</h2>
+        <a href="dashboard.html">Back to Dashboard</a>
+    </header>
+
+    <main class="qr-container">
+
+        <div class="qr-card">
+
+            <h1>▦ QR Payment</h1>
+
+            <p class="description">
+                Generate a payment QR code using your UPI ID and amount.
+            </p>
+
+            <form id="qrForm">
+
+                <input
+                    type="text"
+                    id="qrUpiId"
+                    placeholder="Enter UPI ID"
+                    required>
+
+                <input
+                    type="number"
+                    id="qrAmount"
+                    placeholder="Enter Amount (₹)"
+                    min="1"
+                    step="0.01"
+                    required>
+
+                <button type="submit">
+                    Generate QR Code
+                </button>
+
+            </form>
+
+            <div id="qrResult"></div>
+
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

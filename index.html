@@ -1,0 +1,279 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TransactLive - Digital Banking</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f3f6fb;
+            color: #1e293b;
+        }
+
+        header {
+            background: #102b55;
+            color: white;
+            padding: 18px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        header h2 {
+            font-size: 25px;
+        }
+
+        nav {
+            display: flex;
+            gap: 25px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #93c5fd;
+        }
+
+        .header-buttons {
+            display: flex;
+            gap: 10px;
+        }
+
+        .header-buttons a,
+        .hero a {
+            text-decoration: none;
+        }
+
+        button {
+            padding: 11px 22px;
+            border: none;
+            border-radius: 6px;
+            background: #1769aa;
+            color: white;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #0d4d83;
+        }
+
+        .register-button {
+            background: #ffffff;
+            color: #102b55;
+        }
+
+        .hero {
+            min-height: 410px;
+            background: linear-gradient(120deg, #102b55, #1769aa);
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 18px;
+        }
+
+        .hero p {
+            font-size: 19px;
+            margin-bottom: 30px;
+            color: #dbeafe;
+        }
+
+        .hero button {
+            background: white;
+            color: #102b55;
+            font-weight: bold;
+            padding: 14px 30px;
+        }
+
+        .hero button:hover {
+            background: #dbeafe;
+        }
+
+        #features {
+            padding: 65px 7%;
+            text-align: center;
+        }
+
+        #features h2 {
+            font-size: 30px;
+            color: #102b55;
+            margin-bottom: 35px;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 22px;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 30px 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+            transition: transform 0.2s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .feature-card h3 {
+            color: #1769aa;
+            margin-bottom: 15px;
+        }
+
+        .feature-card p {
+            color: #64748b;
+            line-height: 1.6;
+        }
+
+        #about {
+            background: #102b55;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        @media(max-width: 900px) {
+            .features {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media(max-width: 600px) {
+            header {
+                flex-direction: column;
+            }
+
+            nav {
+                gap: 15px;
+            }
+
+            .hero h1 {
+                font-size: 34px;
+            }
+
+            .features {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+
+        <h2>🏦 TransactLive</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#features">Features</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <div class="header-buttons">
+            <a href="login.html">
+                <button>Login</button>
+            </a>
+
+            <a href="register.html">
+                <button class="register-button">Register</button>
+            </a>
+        </div>
+
+    </header>
+
+    <section id="home" class="hero">
+
+        <h1>Banking Made Simple</h1>
+
+        <p>
+            Secure. Fast. Easy Digital Banking.
+        </p>
+
+        <a href="register.html">
+            <button>Get Started →</button>
+        </a>
+
+    </section>
+
+    <section id="features">
+
+        <h2>Our Banking Services</h2>
+
+        <div class="features">
+
+            <div class="feature-card">
+                <h3>💸 Money Transfer</h3>
+                <p>
+                    Transfer money between accounts easily
+                    using our simulated banking system.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <h3>📱 UPI Payments</h3>
+                <p>
+                    Make simple simulated UPI payments
+                    through TransactLive.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <h3>📊 Transaction History</h3>
+                <p>
+                    View your previous transactions
+                    and payment details.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <h3>🔐 Secure Login</h3>
+                <p>
+                    Access your demonstration banking
+                    account using your login credentials.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer id="about">
+
+        <p>© 2026 TransactLive. Digital Banking Project.</p>
+
+        <p>Designed as a Full Stack Java Banking Application.</p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

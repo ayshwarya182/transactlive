@@ -1,0 +1,210 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TransactLive - Banking Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f3f6fb;
+            color: #172554;
+        }
+
+        header {
+            background: #102b55;
+            color: white;
+            padding: 18px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        header h2 {
+            margin: 0;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+
+        nav button {
+            background: #f59e0b;
+            color: #172554;
+            border: none;
+            padding: 10px 18px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .welcome {
+            background: linear-gradient(120deg, #102b55, #1769aa);
+            color: white;
+            padding: 45px 6%;
+        }
+
+        .welcome h1 {
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        .welcome p {
+            color: #dbeafe;
+        }
+
+        .dashboard {
+            padding: 30px 6%;
+        }
+
+        .dashboard h2 {
+            margin-bottom: 22px;
+        }
+
+        .dashboard-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 22px;
+        }
+
+        .dashboard-card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+            border: 1px solid #e2e8f0;
+            transition: 0.2s;
+        }
+
+        .dashboard-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+        }
+
+        .dashboard-card h3 {
+            color: #102b55;
+            margin-top: 0;
+        }
+
+        .dashboard-card p {
+            color: #64748b;
+            min-height: 40px;
+        }
+
+        .dashboard-card a {
+            display: inline-block;
+            margin-top: 12px;
+            background: #1769aa;
+            color: white;
+            padding: 11px 17px;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+
+        .dashboard-card a:hover {
+            background: #102b55;
+        }
+
+        footer {
+            text-align: center;
+            padding: 22px;
+            color: #64748b;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>🏦 TransactLive</h2>
+
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="index.html">Home</a>
+            <button onclick="logout()">Logout</button>
+        </nav>
+    </header>
+
+    <section class="welcome">
+        <h1>Welcome to TransactLive!</h1>
+        <p>Your Digital Banking Dashboard</p>
+        <p>Manage your banking activities securely and easily.</p>
+    </section>
+
+    <section class="dashboard">
+
+        <h2>Banking Services</h2>
+
+        <div class="dashboard-cards">
+
+            <div class="dashboard-card">
+                <h3>💰 Account Balance</h3>
+                <p>Check your available account balance.</p>
+                <a href="balance.html">Check Balance</a>
+            </div>
+
+            <div class="dashboard-card">
+                <h3>💸 Money Transfer</h3>
+                <p>Transfer money between bank accounts.</p>
+                <a href="transfer.html">Transfer Now</a>
+            </div>
+
+            <div class="dashboard-card">
+                <h3>📱 UPI Payment</h3>
+                <p>Make quick payments using a UPI ID.</p>
+                <a href="upi.html">Pay Now</a>
+            </div>
+
+            <div class="dashboard-card">
+                <h3>📜 Transaction History</h3>
+                <p>View your previous banking transactions.</p>
+                <a href="history.html">View History</a>
+            </div>
+
+            <div class="dashboard-card">
+                <h3>👥 Beneficiaries</h3>
+                <p>Manage your saved beneficiary accounts.</p>
+                <a href="beneficiary.html">Manage Beneficiaries</a>
+            </div>
+
+            <div class="dashboard-card">
+                <h3>📷 QR Payment</h3>
+                <p>Generate a QR code for a payment.</p>
+                <a href="qr.html">Generate QR</a>
+            </div>
+
+            <div class="dashboard-card">
+                <h3>🔐 OTP Verification</h3>
+                <p>Verify your identity using an OTP.</p>
+                <a href="otp.html">Verify OTP</a>
+            </div>
+
+            <div class="dashboard-card">
+                <h3>🧾 Transaction Receipt</h3>
+                <p>View and print your transaction receipts.</p>
+                <a href="history.html">View Receipts</a>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 TransactLive. Digital Banking Project.</p>
+        <p>Educational banking prototype – not a real banking service.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OTP Verification - TransactLive</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f3f6fb;
+        }
+
+        header {
+            background: #102b55;
+            color: white;
+            padding: 18px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .otp-container {
+            max-width: 550px;
+            margin: 45px auto;
+            padding: 20px;
+        }
+
+        .otp-card {
+            background: white;
+            padding: 35px;
+            border-radius: 14px;
+            box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+        }
+
+        h1 {
+            text-align: center;
+            color: #102b55;
+        }
+
+        .description {
+            text-align: center;
+            color: #64748b;
+            margin-bottom: 25px;
+        }
+
+        .otp-section {
+            padding: 20px 0;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        input {
+            width: 100%;
+            padding: 14px;
+            margin: 10px 0;
+            border: 1px solid #cbd5e1;
+            border-radius: 7px;
+            box-sizing: border-box;
+        }
+
+        button {
+            width: 100%;
+            padding: 13px;
+            margin-top: 10px;
+            background: #1769aa;
+            color: white;
+            border: none;
+            border-radius: 7px;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #102b55;
+        }
+
+        #otpGenerateResult,
+        #otpVerifyResult {
+            overflow-wrap: anywhere;
+            color: #334155;
+            margin-top: 15px;
+        }
+
+        .otp-note {
+            text-align: center;
+            color: #64748b;
+            font-size: 12px;
+            margin-top: 20px;
+        }
+
+        @media(max-width: 600px) {
+            .otp-container {
+                margin: 20px auto;
+            }
+
+            .otp-card {
+                padding: 25px 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>🏦 TransactLive</h2>
+        <a href="dashboard.html">Back to Dashboard</a>
+    </header>
+
+    <main class="otp-container">
+
+        <div class="otp-card">
+
+            <h1>🔐 OTP Verification</h1>
+
+            <p class="description">
+                Verify your registered email using a one-time password.
+            </p>
+
+            <div class="otp-section">
+
+                <h3>Step 1: Generate OTP</h3>
+
+                <form id="otpGenerateForm">
+
+                    <input
+                        type="email"
+                        id="otpEmail"
+                        placeholder="Enter your registered email"
+                        required>
+
+                    <button type="submit">Generate OTP</button>
+
+                </form>
+
+                <p id="otpGenerateResult"></p>
+
+            </div>
+
+            <div class="otp-section">
+
+                <h3>Step 2: Verify OTP</h3>
+
+                <form id="otpVerifyForm">
+
+                    <input
+                        type="text"
+                        id="otpCode"
+                        placeholder="Enter OTP"
+                        required>
+
+                    <button type="submit">Verify OTP</button>
+
+                </form>
+
+                <p id="otpVerifyResult"></p>
+
+            </div>
+
+            <p class="otp-note">
+                TransactLive is a demonstration banking project.
+                Do not use real banking credentials.
+            </p>
+
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
